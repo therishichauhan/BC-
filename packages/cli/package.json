@@ -1,0 +1,57 @@
+{
+  "name": "bcpp",
+  "version": "0.1.0",
+  "description": "CLI for BC++ programming language",
+  "source": "src/index.ts",
+  "main": "bin/index.js",
+  "bin": {
+    "bcpp": "./bin/index.js"
+  },
+  "files": [
+    "bin"
+  ],
+  "scripts": {
+    "dev": "node --loader ts-node/esm",
+    "build": "tsup src/* --dts --outDir bin"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/bc-plus-plus.git"
+  },
+  "keywords": [
+    "programming",
+    "language",
+    "bc++",
+    "bc-plus-plus",
+    "cli",
+    "javascript",
+    "typescript"
+  ],
+  "contributors": [
+    {
+      "name": "Your Name",
+      "url": "https://github.com/yourusername"
+    }
+  ],
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/yourusername/bc-plus-plus/issues"
+  },
+  "homepage": "https://github.com/yourusername/bc-plus-plus#readme",
+  "dependencies": {
+    "yargs": "^17.3.1",
+    "chalk": "^5.0.0",
+    "bc-plus-plus-interpreter": "*",
+    "bc-plus-plus-parser": "*"
+  },
+  "devDependencies": {
+    "ts-node": "^10.4.0",
+    "ts-jest": "^27.1.2",
+    "tsup": "^5.11.11",
+    "jest": "^27.4.5",
+    "@types/jest": "^27.4.0",
+    "@types/yargs": "^17.0.8",
+    "config": "*",
+    "tsconfig": "*"
+  }
+}

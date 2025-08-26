@@ -1,0 +1,9 @@
+{
+  "extends": "../tsconfig/base.json",
+  "compilerOptions": {
+    "outDir": "bin",
+    "rootDir": "src"
+  },
+  "include": ["src"],
+  "exclude": ["bin", "build", "node_modules"]
+}
