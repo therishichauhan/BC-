@@ -52,8 +52,9 @@ repeat_kar_madarchod (3) {
 ## Language Keywords
 
 #### Core Keywords (Hindi/Hinglish)
+
 - `chomu` - Variable declaration
-- `sun_na_lode` - Function declaration  
+- `sun_na_lode` - Function declaration
 - `bol_na_bsdk` - Print statement
 - `agar_bsdk` - If statement
 - `warna_mc` - Else clause
@@ -62,59 +63,21 @@ repeat_kar_madarchod (3) {
 - `continue` - Continue loop
 - `return` - Return from function
 
-## Operators
-
-#### Arithmetic
-- `+`, `-`, `*`, `/`, `%`
-
-#### Assignment  
-- `=`, `+=`, `-=`, `*=`, `/=`, `%=`
-
-#### Comparison
-- `==`, `!=`, `<`, `<=`, `>`, `>=`
-
-#### Logical
-- `&&` (AND), `||` (OR), `!` (NOT)
-
 ## CLI Options
 
 ```bash
 node packages/cli/bin/index.js <file>              # Execute a BC++ file
-node packages/cli/bin/index.js <file> --verbose    # Run with verbose output  
+node packages/cli/bin/index.js <file> --verbose    # Run with verbose output
 node packages/cli/bin/index.js <file> --ast        # Print the Abstract Syntax Tree
 ```
 
-## Language Features
-
-✅ **Implemented:**
-- Variable declarations with `chomu`
-- Print statements with `bol_na_bsdk()`
-- Conditional statements (`agar_bsdk` / `warna_mc`)
-- Fixed iteration loops (`repeat_kar_madarchod`)
-- Arithmetic operations (`+`, `-`, `*`, `/`, `%`)
-- Assignment operations (`=`, `+=`, `-=`, `*=`, `/=`, `%=`)
-- Comparison operations (`==`, `!=`, `<`, `<=`, `>`, `>=`)
-- Logical operations (`&&`, `||`, `!`)
-- String and numeric literals
-- Boolean values (`true`, `false`)
-- Null values (`nullptr`)
-- Comments (`//` and `/* */`)
-
 🚧 **Planned:**
+
 - Function declarations (`sun_na_lode`)
 - More complex control flow
 - Arrays and objects
 
-## Project Structure
-
-```
-├── packages/
-│   ├── parser/         # BC++ parser and tokenizer
-│   ├── interpreter/    # AST interpreter  
-│   └── cli/           # Command-line interface
-└── examples/
-    └── proper-hello-world.bcpp   # Sample BC++ program
-```
+````
 
 ## Development
 
@@ -122,7 +85,7 @@ node packages/cli/bin/index.js <file> --ast        # Print the Abstract Syntax T
 npm install
 npm run build
 npm test
-```
+````
 
 ## License
 
