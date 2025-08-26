@@ -20,8 +20,6 @@ cd ../interpreter && npm run build
 cd ../cli && npm run build
 cd ../..
 
-# Run BC++ programs
-node packages/cli/bin/index.js examples/proper-hello-world.bcpp
 ```
 
 ## Example
@@ -71,21 +69,13 @@ node packages/cli/bin/index.js <file> --verbose    # Run with verbose output
 node packages/cli/bin/index.js <file> --ast        # Print the Abstract Syntax Tree
 ```
 
-🚧 **Planned:**
-
-- Function declarations (`sun_na_lode`)
-- More complex control flow
-- Arrays and objects
-
-````
-
 ## Development
 
 ```bash
 npm install
 npm run build
 npm test
-````
+```
 
 ## License
 
